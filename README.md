@@ -2,6 +2,8 @@
 
 At a $99.99 bid and $100.01 ask, the midpoint is $100. But if the bid queue is much larger than the ask queue, the next price may be more likely to rise. I reproduced [Sasha Stoikov's microprice](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2970694), which learns a midpoint adjustment from the spread and top-of-book size imbalance. Then I asked whether that adjustment helps predict the *next second's midpoint* when the input quote is 0, 1, 5, or 10 seconds old.
 
+[Walk through a real CVX forecast in the visual notebook](quote-replay.ipynb). The saved figures open on GitHub. Use the Colab link in the notebook to change the stock, decision time, or quote age.
+
 ## Method
 
 I used Stoikov's [BAC and CVX samples and reference notebook](https://github.com/sstoikov/microprice/tree/4e5f29a843cb59f82bf3c64b0725642792048124), pinned to commit `4e5f29a843cb59f82bf3c64b0725642792048124`. The CSVs have one quote snapshot per second, not every exchange event. They have 22 observed trading dates, March 1–30, 2011, despite filenames ending in March 31. A tick is $0.01. I fitted each stock on the first 16 dates (through March 22) and evaluated on the last six (March 23–30).
