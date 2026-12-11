@@ -1,0 +1,3 @@
+symbol,source_rows,source_days,train_rows,train_days,test_days,exact_pairs,supported_pairs,large_moves_excluded,fit_pairs,max_g6_g10_tick,float_boundary_lost_in_reference,test_rows,common_test_rows,excluded_test_rows,first_test_date,last_test_date
+BAC,521128,22,378951,16,6,378935,378925,271,378654,2.602162107e-06,4185,142177,142111,66,2011-03-23,2011-03-30
+CVX,521261,22,379088,16,6,379072,352695,32042,320653,1.596337375e-05,26324,142173,136809,5364,2011-03-23,2011-03-30
